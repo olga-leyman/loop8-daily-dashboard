@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-01T04:21:11Z",
+  "updated_at": "2026-12-02T12:07:23Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Nov 30, 2026",
+    "label": "Sep 10\u2013Dec 2, 2026",
     "start": "2026-09-10",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 1941,
-    "registrations": 587,
-    "registrations_android": 361,
-    "registrations_ios": 226,
-    "trials": 441,
-    "desktop_sync": 11,
-    "password_import": 13,
-    "tru8_usernames": 224,
+    "installs": 1977,
+    "registrations": 591,
+    "registrations_android": 363,
+    "registrations_ios": 228,
+    "trials": 445,
+    "desktop_sync": 12,
+    "password_import": 14,
+    "tru8_usernames": 227,
     "paid_plans": 0,
     "cancels": 1,
     "install_to_account_pct": 30
@@ -25,22 +25,22 @@
   "funnel": [
     {
       "action": "Opened the app this week",
-      "people": 484,
-      "share": "82%"
+      "people": 489,
+      "share": "83%"
     },
     {
       "action": "Trial Granted",
-      "people": 441,
+      "people": 445,
       "share": "75%"
     },
     {
       "action": "Privacy Mate scan completed",
-      "people": 157,
+      "people": 158,
       "share": "27%"
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 224,
+      "people": 227,
       "share": "38%"
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "action": "Application paired (desktop sync)",
-      "people": 11,
+      "people": 12,
       "share": "\u2014"
     },
     {
       "action": "Passwords Imported",
-      "people": 13,
+      "people": 14,
       "share": "2%"
     }
   ],
@@ -608,7 +608,7 @@
     },
     {
       "day": "Fri 11/27",
-      "installs": 27,
+      "installs": 28,
       "registrations": 11,
       "trials": 10,
       "tru8": 5
@@ -628,21 +628,35 @@
       "tru8": 3
     },
     {
-      "day": "Mon 11/30*",
-      "installs": 19,
+      "day": "Mon 11/30",
+      "installs": 22,
       "registrations": 9,
       "trials": 9,
       "tru8": 7
+    },
+    {
+      "day": "Tue 12/1",
+      "installs": 28,
+      "registrations": 2,
+      "trials": 2,
+      "tru8": 2
+    },
+    {
+      "day": "Wed 12/2*",
+      "installs": 4,
+      "registrations": 2,
+      "trials": 2,
+      "tru8": 1
     }
   ],
   "email_push": {
-    "l8_01_delivered": 32,
+    "l8_01_delivered": 37,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 33,
-    "no_live_email": 543
+    "no_live_email": 547
   },
   "alerts": []
 }
