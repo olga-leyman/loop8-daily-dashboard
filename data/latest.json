@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-02T12:07:23Z",
+  "updated_at": "2026-12-03T16:13:20Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 2, 2026",
+    "label": "Sep 10\u2013Dec 3, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-02"
+    "end": "2026-12-03"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 1977,
-    "registrations": 591,
-    "registrations_android": 363,
-    "registrations_ios": 228,
-    "trials": 445,
+    "installs": 2020,
+    "registrations": 595,
+    "registrations_android": 364,
+    "registrations_ios": 231,
+    "trials": 449,
     "desktop_sync": 12,
     "password_import": 14,
-    "tru8_usernames": 227,
+    "tru8_usernames": 231,
     "paid_plans": 0,
     "cancels": 1,
-    "install_to_account_pct": 30
+    "install_to_account_pct": 29
   },
   "funnel": [
     {
       "action": "Opened the app this week",
-      "people": 489,
+      "people": 493,
       "share": "83%"
     },
     {
       "action": "Trial Granted",
-      "people": 445,
+      "people": 449,
       "share": "75%"
     },
     {
       "action": "Privacy Mate scan completed",
-      "people": 158,
+      "people": 160,
       "share": "27%"
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 227,
-      "share": "38%"
+      "people": 231,
+      "share": "39%"
     },
     {
       "action": "Recovery contact added",
@@ -629,7 +629,7 @@
     },
     {
       "day": "Mon 11/30",
-      "installs": 22,
+      "installs": 23,
       "registrations": 9,
       "trials": 9,
       "tru8": 7
@@ -642,21 +642,28 @@
       "tru8": 2
     },
     {
-      "day": "Wed 12/2*",
-      "installs": 4,
-      "registrations": 2,
-      "trials": 2,
-      "tru8": 1
+      "day": "Wed 12/2",
+      "installs": 21,
+      "registrations": 3,
+      "trials": 3,
+      "tru8": 2
+    },
+    {
+      "day": "Thu 12/3*",
+      "installs": 25,
+      "registrations": 3,
+      "trials": 3,
+      "tru8": 3
     }
   ],
   "email_push": {
-    "l8_01_delivered": 37,
+    "l8_01_delivered": 43,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 33,
-    "no_live_email": 547
+    "no_live_email": 551
   },
   "alerts": []
 }
