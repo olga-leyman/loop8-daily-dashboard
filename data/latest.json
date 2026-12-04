@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:07:39Z",
+  "updated_at": "2026-12-04T21:48:22Z",
   "timezone": "America/Los_Angeles",
   "window": {
     "label": "Sep 10\u2013Dec 4, 2026",
@@ -10,14 +10,14 @@
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2043,
-    "registrations": 598,
+    "installs": 2058,
+    "registrations": 601,
     "registrations_android": 366,
-    "registrations_ios": 232,
-    "trials": 452,
+    "registrations_ios": 235,
+    "trials": 455,
     "desktop_sync": 13,
     "password_import": 14,
-    "tru8_usernames": 234,
+    "tru8_usernames": 235,
     "paid_plans": 0,
     "cancels": 1,
     "install_to_account_pct": 29
@@ -25,22 +25,22 @@
   "funnel": [
     {
       "action": "Opened the app this week",
-      "people": 496,
+      "people": 497,
       "share": "83%"
     },
     {
       "action": "Trial Granted",
-      "people": 452,
+      "people": 455,
       "share": "76%"
     },
     {
       "action": "Privacy Mate scan completed",
-      "people": 161,
+      "people": 162,
       "share": "27%"
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 234,
+      "people": 235,
       "share": "39%"
     },
     {
@@ -657,20 +657,20 @@
     },
     {
       "day": "Fri 12/4*",
-      "installs": 5,
-      "registrations": 0,
-      "trials": 0,
-      "tru8": 0
+      "installs": 20,
+      "registrations": 3,
+      "trials": 3,
+      "tru8": 1
     }
   ],
   "email_push": {
-    "l8_01_delivered": 44,
+    "l8_01_delivered": 47,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 33,
-    "no_live_email": 554
+    "no_live_email": 557
   },
   "alerts": []
 }
