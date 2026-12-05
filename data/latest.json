@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-04T21:48:22Z",
+  "updated_at": "2026-12-05T21:40:35Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 4, 2026",
+    "label": "Sep 10\u2013Dec 5, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-04"
+    "end": "2026-12-05"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2058,
-    "registrations": 601,
+    "installs": 2081,
+    "registrations": 603,
     "registrations_android": 366,
-    "registrations_ios": 235,
-    "trials": 455,
+    "registrations_ios": 237,
+    "trials": 457,
     "desktop_sync": 13,
     "password_import": 14,
-    "tru8_usernames": 235,
+    "tru8_usernames": 237,
     "paid_plans": 0,
     "cancels": 1,
     "install_to_account_pct": 29
@@ -26,11 +26,11 @@
     {
       "action": "Opened the app this week",
       "people": 497,
-      "share": "83%"
+      "share": "82%"
     },
     {
       "action": "Trial Granted",
-      "people": 455,
+      "people": 457,
       "share": "76%"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 235,
+      "people": 237,
       "share": "39%"
     },
     {
@@ -601,7 +601,7 @@
     },
     {
       "day": "Thu 11/26",
-      "installs": 29,
+      "installs": 30,
       "registrations": 4,
       "trials": 4,
       "tru8": 3
@@ -656,21 +656,28 @@
       "tru8": 6
     },
     {
-      "day": "Fri 12/4*",
-      "installs": 20,
+      "day": "Fri 12/4",
+      "installs": 27,
       "registrations": 3,
       "trials": 3,
       "tru8": 1
+    },
+    {
+      "day": "Sat 12/5*",
+      "installs": 15,
+      "registrations": 2,
+      "trials": 2,
+      "tru8": 2
     }
   ],
   "email_push": {
-    "l8_01_delivered": 47,
+    "l8_01_delivered": 50,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 33,
-    "no_live_email": 557
+    "no_live_email": 559
   },
   "alerts": []
 }
