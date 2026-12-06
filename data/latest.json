@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-05T21:40:35Z",
+  "updated_at": "2026-12-06T21:38:23Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 5, 2026",
+    "label": "Sep 10\u2013Dec 6, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2081,
-    "registrations": 603,
+    "installs": 2109,
+    "registrations": 606,
     "registrations_android": 366,
-    "registrations_ios": 237,
-    "trials": 457,
+    "registrations_ios": 240,
+    "trials": 460,
     "desktop_sync": 13,
     "password_import": 14,
-    "tru8_usernames": 237,
+    "tru8_usernames": 239,
     "paid_plans": 0,
     "cancels": 1,
     "install_to_account_pct": 29
@@ -25,12 +25,12 @@
   "funnel": [
     {
       "action": "Opened the app this week",
-      "people": 497,
+      "people": 499,
       "share": "82%"
     },
     {
       "action": "Trial Granted",
-      "people": 457,
+      "people": 460,
       "share": "76%"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 237,
+      "people": 239,
       "share": "39%"
     },
     {
@@ -615,7 +615,7 @@
     },
     {
       "day": "Sat 11/28",
-      "installs": 19,
+      "installs": 20,
       "registrations": 7,
       "trials": 7,
       "tru8": 6
@@ -663,21 +663,28 @@
       "tru8": 1
     },
     {
-      "day": "Sat 12/5*",
-      "installs": 15,
+      "day": "Sat 12/5",
+      "installs": 28,
+      "registrations": 3,
+      "trials": 3,
+      "tru8": 3
+    },
+    {
+      "day": "Sun 12/6*",
+      "installs": 14,
       "registrations": 2,
       "trials": 2,
-      "tru8": 2
+      "tru8": 1
     }
   ],
   "email_push": {
-    "l8_01_delivered": 50,
+    "l8_01_delivered": 52,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
-    "push_opened": 33,
-    "no_live_email": 559
+    "push_opened": 34,
+    "no_live_email": 562
   },
   "alerts": []
 }
