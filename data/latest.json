@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-10T04:48:21Z",
+  "updated_at": "2026-12-11T06:55:57Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 9, 2026",
+    "label": "Sep 10\u2013Dec 10, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2190,
-    "registrations": 616,
-    "registrations_android": 368,
-    "registrations_ios": 248,
-    "trials": 470,
-    "desktop_sync": 13,
+    "installs": 2202,
+    "registrations": 618,
+    "registrations_android": 369,
+    "registrations_ios": 249,
+    "trials": 472,
+    "desktop_sync": 14,
     "password_import": 14,
-    "tru8_usernames": 246,
+    "tru8_usernames": 247,
     "paid_plans": 0,
     "cancels": 1,
     "install_to_account_pct": 28
@@ -25,12 +25,12 @@
   "funnel": [
     {
       "action": "Opened the app this week",
-      "people": 506,
+      "people": 508,
       "share": "82%"
     },
     {
       "action": "Trial Granted",
-      "people": 470,
+      "people": 472,
       "share": "76%"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "action": "Tru8 Connect profile created",
-      "people": 246,
+      "people": 247,
       "share": "40%"
     },
     {
@@ -50,7 +50,7 @@
     },
     {
       "action": "Application paired (desktop sync)",
-      "people": 13,
+      "people": 14,
       "share": "\u2014"
     },
     {
@@ -629,21 +629,21 @@
     },
     {
       "day": "Mon 11/30",
-      "installs": 23,
+      "installs": 24,
       "registrations": 9,
       "trials": 9,
       "tru8": 7
     },
     {
       "day": "Tue 12/1",
-      "installs": 28,
+      "installs": 29,
       "registrations": 2,
       "trials": 2,
       "tru8": 2
     },
     {
       "day": "Wed 12/2",
-      "installs": 21,
+      "installs": 22,
       "registrations": 3,
       "trials": 3,
       "tru8": 2
@@ -691,21 +691,28 @@
       "tru8": 2
     },
     {
-      "day": "Wed 12/9*",
+      "day": "Wed 12/9",
       "installs": 12,
       "registrations": 4,
       "trials": 4,
       "tru8": 2
+    },
+    {
+      "day": "Thu 12/10*",
+      "installs": 9,
+      "registrations": 2,
+      "trials": 2,
+      "tru8": 1
     }
   ],
   "email_push": {
-    "l8_01_delivered": 61,
+    "l8_01_delivered": 64,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 34,
-    "no_live_email": 572
+    "no_live_email": 574
   },
   "alerts": []
 }
