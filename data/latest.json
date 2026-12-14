@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-13T05:31:24Z",
+  "updated_at": "2026-12-14T04:47:30Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 12, 2026",
+    "label": "Sep 10\u2013Dec 13, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2236,
+    "installs": 2243,
     "registrations": 623,
     "registrations_android": 371,
     "registrations_ios": 252,
@@ -712,20 +712,27 @@
       "tru8": 2
     },
     {
-      "day": "Sat 12/12*",
+      "day": "Sat 12/12",
       "installs": 22,
       "registrations": 3,
       "trials": 3,
       "tru8": 1
+    },
+    {
+      "day": "Sun 12/13*",
+      "installs": 7,
+      "registrations": 0,
+      "trials": 0,
+      "tru8": 0
     }
   ],
   "email_push": {
-    "l8_01_delivered": 69,
+    "l8_01_delivered": 71,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
-    "push_opened": 35,
+    "push_opened": 36,
     "no_live_email": 579
   },
   "alerts": []
