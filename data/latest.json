@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:10:25Z",
+  "updated_at": "2026-12-16T06:56:59Z",
   "timezone": "America/Los_Angeles",
   "window": {
     "label": "Sep 10\u2013Dec 15, 2026",
@@ -10,7 +10,7 @@
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2259,
+    "installs": 2263,
     "registrations": 625,
     "registrations_android": 372,
     "registrations_ios": 253,
@@ -734,7 +734,7 @@
     },
     {
       "day": "Tue 12/15*",
-      "installs": 1,
+      "installs": 5,
       "registrations": 1,
       "trials": 1,
       "tru8": 0
@@ -746,7 +746,7 @@
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
-    "push_opened": 36,
+    "push_opened": 37,
     "no_live_email": 581
   },
   "alerts": []
