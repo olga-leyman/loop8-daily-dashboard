@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-17T23:17:11Z",
+  "updated_at": "2026-12-18T18:36:09Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 17, 2026",
+    "label": "Sep 10\u2013Dec 18, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2271,
+    "installs": 2273,
     "registrations": 625,
     "registrations_android": 372,
     "registrations_ios": 253,
     "trials": 479,
     "desktop_sync": 14,
-    "password_import": 16,
+    "password_import": 17,
     "tru8_usernames": 251,
     "paid_plans": 0,
     "cancels": 1,
-    "install_to_account_pct": 28
+    "install_to_account_pct": 27
   },
   "funnel": [
     {
@@ -55,7 +55,7 @@
     },
     {
       "action": "Passwords Imported",
-      "people": 16,
+      "people": 17,
       "share": "3%"
     }
   ],
@@ -747,7 +747,14 @@
       "tru8": 1
     },
     {
-      "day": "Thu 12/17*",
+      "day": "Thu 12/17",
+      "installs": 2,
+      "registrations": 0,
+      "trials": 0,
+      "tru8": 0
+    },
+    {
+      "day": "Fri 12/18*",
       "installs": 2,
       "registrations": 0,
       "trials": 0,
