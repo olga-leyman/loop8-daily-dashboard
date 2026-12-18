@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:36:09Z",
+  "updated_at": "2026-12-18T23:18:53Z",
   "timezone": "America/Los_Angeles",
   "window": {
     "label": "Sep 10\u2013Dec 18, 2026",
@@ -10,7 +10,7 @@
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2273,
+    "installs": 2274,
     "registrations": 625,
     "registrations_android": 372,
     "registrations_ios": 253,
@@ -636,7 +636,7 @@
     },
     {
       "day": "Tue 12/1",
-      "installs": 29,
+      "installs": 30,
       "registrations": 2,
       "trials": 2,
       "tru8": 2
