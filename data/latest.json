@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-19T22:43:01Z",
+  "updated_at": "2026-12-20T18:06:52Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 19, 2026",
+    "label": "Sep 10\u2013Dec 20, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2277,
+    "installs": 2278,
     "registrations": 625,
     "registrations_android": 372,
     "registrations_ios": 253,
@@ -761,8 +761,15 @@
       "tru8": 0
     },
     {
-      "day": "Sat 12/19*",
-      "installs": 1,
+      "day": "Sat 12/19",
+      "installs": 2,
+      "registrations": 0,
+      "trials": 0,
+      "tru8": 0
+    },
+    {
+      "day": "Sun 12/20*",
+      "installs": 0,
       "registrations": 0,
       "trials": 0,
       "tru8": 0
