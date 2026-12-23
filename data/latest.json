@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22T20:12:24Z",
+  "updated_at": "2026-12-23T19:53:43Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 22, 2026",
+    "label": "Sep 10\u2013Dec 23, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2283,
-    "registrations": 626,
+    "installs": 2285,
+    "registrations": 627,
     "registrations_android": 373,
-    "registrations_ios": 253,
-    "trials": 480,
+    "registrations_ios": 254,
+    "trials": 481,
     "desktop_sync": 15,
     "password_import": 17,
     "tru8_usernames": 251,
@@ -30,13 +30,13 @@
     },
     {
       "action": "Trial Granted",
-      "people": 480,
+      "people": 481,
       "share": "77%"
     },
     {
       "action": "Privacy Mate scan completed",
       "people": 166,
-      "share": "27%"
+      "share": "26%"
     },
     {
       "action": "Tru8 Connect profile created",
@@ -782,21 +782,28 @@
       "tru8": 0
     },
     {
-      "day": "Tue 12/22*",
-      "installs": 2,
+      "day": "Tue 12/22",
+      "installs": 4,
+      "registrations": 1,
+      "trials": 1,
+      "tru8": 0
+    },
+    {
+      "day": "Wed 12/23*",
+      "installs": 0,
       "registrations": 0,
       "trials": 0,
       "tru8": 0
     }
   ],
   "email_push": {
-    "l8_01_delivered": 74,
+    "l8_01_delivered": 75,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
     "trial_email_opened": 10,
     "push_opened": 37,
-    "no_live_email": 582
+    "no_live_email": 583
   },
   "alerts": []
 }
