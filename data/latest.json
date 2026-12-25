@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-24T23:58:36Z",
+  "updated_at": "2026-12-25T19:35:33Z",
   "timezone": "America/Los_Angeles",
   "window": {
-    "label": "Sep 10\u2013Dec 24, 2026",
+    "label": "Sep 10\u2013Dec 25, 2026",
     "start": "2026-09-10",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "product": {
     "spend_50pct": 1063,
     "cpa_50pct": 21,
     "cpi_50pct": 7.7,
-    "installs": 2293,
+    "installs": 2296,
     "registrations": 627,
     "registrations_android": 373,
     "registrations_ios": 254,
     "trials": 481,
     "desktop_sync": 15,
-    "password_import": 17,
+    "password_import": 18,
     "tru8_usernames": 251,
     "paid_plans": 0,
     "cancels": 1,
@@ -45,7 +45,7 @@
     },
     {
       "action": "Recovery contact added",
-      "people": 6,
+      "people": 7,
       "share": "1%"
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "action": "Passwords Imported",
-      "people": 17,
+      "people": 18,
       "share": "3%"
     }
   ],
@@ -796,15 +796,22 @@
       "tru8": 0
     },
     {
-      "day": "Thu 12/24*",
+      "day": "Thu 12/24",
       "installs": 4,
+      "registrations": 0,
+      "trials": 0,
+      "tru8": 0
+    },
+    {
+      "day": "Fri 12/25*",
+      "installs": 3,
       "registrations": 0,
       "trials": 0,
       "tru8": 0
     }
   ],
   "email_push": {
-    "l8_01_delivered": 76,
+    "l8_01_delivered": 77,
     "onboarding_received_people": 44,
     "onboarding_opened_people": 22,
     "onboarding_clicked_people": 3,
